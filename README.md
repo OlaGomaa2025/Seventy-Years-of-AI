@@ -1,6 +1,6 @@
 # Seventy years of AI
 
-An interactive timeline of selected AI milestones, from 1950 to 2026. Choose a year, open the + points on each picture, or press "Play with sound" to watch it like a video.
+An interactive timeline of selected AI milestones, from 1950 to 2026. It plays by itself, year by year, with narration. For each year you can read what happened, look closer at one thing in the picture, and see why it matters. Clicking does not stop the sound.
 
 Everything is in one file, `index.html`. The pictures, narration and font are inside it, so it makes no outside requests.
 
